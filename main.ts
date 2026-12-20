@@ -1,3 +1,4 @@
+// The excuse: remembered at 3 a.m., then avoidance did the rest.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =

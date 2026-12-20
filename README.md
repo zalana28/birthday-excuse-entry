@@ -1,7 +1,9 @@
 # The Funniest One-Line Excuse for Forgetting a Birthday
 
-![rank](https://make.fun/badge/zalana28/birthday-excuse-entry/rank.svg)
-![reward](https://make.fun/badge/zalana28/birthday-excuse-entry/reward.svg)
+[![make.fun bounty](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b.svg)](https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b)
+![rank](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b/zalana28/birthday-excuse-entry/rank.svg)
+![reward](https://make.fun/badge/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b/zalana28/birthday-excuse-entry/reward.svg)
+
 
 Bounty: https://make.fun/bounty/u-quiet-lynx-81-4630-the-funniest-one-line-excuse-for-826b578b
 
